@@ -1,0 +1,6 @@
+RIUDECOLS / NEXUS — versión de desarrollo
+Subir index.html, data.js y assets/ a GitHub Pages. Abrir index.html en un servidor web.
+Administrador: 0712. Progreso local por navegador; no hay sincronización entre Mac e iPad.
+Solo los sobres P01–P12 son físicos. No se incluyen sus copias.
+Actos I–III disponibles. Acto IV y resolución pendientes. No hay sonido.
+El PIN y los desbloqueos son mecanismos narrativos, no seguridad real. No inspeccionar código durante el juego.
